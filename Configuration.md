@@ -1,4 +1,3 @@
-# Configuration
 Currently the app is configurable via a JSON file, which lies at `~/.uwuNote/app.json`.
 
 ## Available options
